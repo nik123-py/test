@@ -1,0 +1,116 @@
+# ART-AI Demo Video Script — 5 Minutes
+
+> **Format:** `[TIMESTAMP]` → what's on screen | **Narration** in quotes  
+> **Estimated pace:** ~130 words/min (natural, confident, unhurried)
+
+---
+
+## 🎬 ACT 1: Hook & Introduction (0:00 – 0:45)
+
+### [0:00 – 0:15] — Opening Hook
+**On screen:** Dark screen → ART-AI logo fades in → tagline: *"Autonomous. Intelligent. Continuous."*
+
+> "What if your red team never slept? What if it learned from every failed attack, adapted its strategy in real-time, and was guided by the world's largest exploit database? That's ART-AI — Autonomous Red Team AI."
+
+### [0:15 – 0:45] — Problem & Solution
+**On screen:** Show the **Home Page** dashboard with live stats (environment state, access level, available actions)
+
+> "Traditional penetration testing is manual, time-consuming, and limited by human bandwidth. Tools like Pentera and Cymulate use fixed playbooks — they don't learn.
+>
+> ART-AI is different. It's a full-stack autonomous red teaming platform powered by **Knowledge-Augmented Reinforcement Learning** — or KARL. Our Q-learning agent doesn't just follow scripts. It learns optimal attack paths through trial and error, and it's guided by real-world intelligence from Exploit-DB.
+>
+> Let me show you every component."
+
+---
+
+## 🎬 ACT 2: Core Pentester Toolkit (0:45 – 2:30)
+
+### [0:45 – 1:15] — Network Scanner
+**On screen:** Navigate to **Network Scanner** page → enter a target IP → click Scan → show results populating (open ports, services, OS fingerprint)
+
+> "First up — reconnaissance. Our **Network Scanner** performs port scanning, service discovery, and OS fingerprinting. I'll scan a target — you can see it discovering open ports like 80, 443, 22, identifying services like Apache and OpenSSH, and even fingerprinting the operating system. This data feeds directly into our AI agent later."
+
+### [1:15 – 1:45] — Vulnerability Scanner
+**On screen:** Navigate to **Vulnerability Scanner** → enter the same target → run scan → show vulnerability list with severity ratings
+
+> "Next, the **Vulnerability Scanner**. This is a multi-engine scanner enhanced with ML-powered predictions. It identifies vulnerabilities, assigns severity scores, and — here's the key part — auto-generates exploit suggestions for each finding. Notice how it correlates CVEs with known exploits. This isn't just detection — it's actionable intelligence."
+
+### [1:45 – 2:10] — Exploit Generator
+**On screen:** Navigate to **Exploit Generator** → select exploit type (e.g., SQL Injection) → configure target endpoint → click Generate → show generated payloads with success probability scores
+
+> "Now the **Exploit Generator**. ART-AI generates over 10 types of exploits — SQL injection with UNION, boolean, and time-based variants, reflected and stored XSS, command injection, path traversal, SSRF, XXE, and more. Each payload comes with a success probability score powered by our ML models. I'll generate a SQL injection payload — you can see three variants with confidence scores ranked by likelihood of success."
+
+### [2:10 – 2:30] — Code Vulnerability Analysis
+**On screen:** Navigate to **Code Analysis** → paste a sample C code snippet with a buffer overflow → click Analyze → show ML model results with severity and remediation
+
+> "We also have **Code Vulnerability Analysis**. Paste any C or C++ source code, and our PyTorch-based ML model analyzes it for vulnerabilities — buffer overflows, injection flaws, use-after-free. It gives you severity ratings and specific remediation guidance. This is powered by a trained deep learning model, not just pattern matching."
+
+---
+
+## 🎬 ACT 3: AI & Reinforcement Learning (2:30 – 3:45)
+
+### [2:30 – 3:05] — AI Attack Simulation
+**On screen:** Navigate to **Simulation** page → set iterations to 50 → click Start Simulation → watch real-time attack progress → show the **Attack Path Visualization** graph with green (success), gray (failed), red (blocked) paths
+
+> "This is the heart of ART-AI — the **AI Attack Simulation**. I'll run 50 iterations. Watch the Q-learning agent explore different attack strategies in real-time. It tries SQL injection, fails, pivots to path traversal, escalates from public access to internal, then to admin.
+>
+> The interactive graph shows the attack tree — green nodes are successful paths, gray are failed attempts, and red are blocked by defenses. Over iterations, the agent converges on the optimal attack chain."
+
+### [3:05 – 3:25] — RL Agent Dashboard
+**On screen:** Navigate to **RL Agent** page → show Q-table heatmap, learning curves, exploration vs exploitation rate, reward history, and knowledge hints
+
+> "The **RL Agent Dashboard** gives you full visibility into the agent's brain. You can see the Q-table values, the learning curve showing rewards increasing over episodes, the exploration-exploitation balance, and — critically — the **Exploit-DB knowledge hints** that guide the agent. When a hint matches and succeeds, the agent gets a massive +100 reward. This is what makes KARL unique."
+
+### [3:25 – 3:45] — Attack History
+**On screen:** Navigate to **Attack History** → show stored attack paths with timestamps, success rates, and interactive path graph
+
+> "Every attack path is stored and visualized in the **Attack History**. You can review past sessions, compare strategies, and identify which attack chains were most effective. This is invaluable for understanding your attack surface over time."
+
+---
+
+## 🎬 ACT 4: Automation & AI Assistant (3:45 – 4:30)
+
+### [3:45 – 4:05] — Autonomous Scheduler
+**On screen:** Navigate to **Autonomous Scheduler** → set target and interval (e.g., every 15 minutes) → enable autonomous mode → show scheduled runs and status
+
+> "The **Autonomous Scheduler** is what makes ART-AI truly continuous. Set a target, choose an interval — say every 15 minutes — and enable autonomous mode. The system will continuously cycle through scanning, exploit generation, and attack simulation without any manual re-triggering. This is 24/7 red teaming on autopilot."
+
+### [4:05 – 4:30] — Pentest AI Assistant
+**On screen:** Navigate to **Pentest Chat** → type: "I found an open SSH port on the target running OpenSSH 7.6. What should I try?" → show AI response with exploit suggestions and next steps
+
+> "Need guidance mid-assessment? The **Pentest AI Assistant** is your in-tool expert. It connects to Ollama or Google Gemini. I'll ask: 'I found an open SSH port running OpenSSH 7.6 — what should I try?' — and it gives me contextual attack suggestions, relevant CVEs, and recommended next steps. It's like having a senior pentester on call."
+
+---
+
+## 🎬 ACT 5: Compliance, Reporting & Quantum Defender (4:30 – 5:00)
+
+### [4:30 – 4:42] — Compliance Dashboard
+**On screen:** Navigate to **Compliance Dashboard** → show security posture score, compliance framework mappings, evidence collection status
+
+> "For the blue team side — the **Compliance Dashboard** provides security posture scoring, maps findings to compliance frameworks, and collects evidence for auditors. Everything the red team discovers is automatically organized for compliance reporting."
+
+### [4:42 – 4:52] — Report Generation
+**On screen:** Navigate to **Report Generation** → click Generate Report → show the structured penetration test report with executive summary, findings, and remediation
+
+> "And with one click, the **Report Generator** creates a full penetration test report — executive summary, detailed findings, risk ratings, and remediation recommendations. Ready to hand to stakeholders."
+
+### [4:52 – 5:00] — Quantum Defender & Closing
+**On screen:** Quick flash of **Quantum Defender** page showing advanced threat simulation → Cut back to Home Page → ART-AI logo
+
+> "We've also built **Quantum Defender** for advanced threat simulation and defense analysis — pushing the boundaries of what autonomous security can do.
+>
+> ART-AI — one platform, twelve tools, powered by Knowledge-Augmented Reinforcement Learning. Autonomous. Intelligent. Continuous. Thank you!"
+
+---
+
+## 📋 Recording Tips
+
+| Tip | Detail |
+|-----|--------|
+| **Pre-load all pages** | Open each page in a browser tab before recording to avoid loading delays |
+| **Use a target** | Have the backend running and use `localhost` or a Docker lab target for live demos |
+| **Pre-run a simulation** | Run a 50-iteration simulation before recording so Attack History and RL Agent Dashboard have data |
+| **Screen resolution** | Record at 1920×1080 for crisp visuals |
+| **Voiceover** | Record narration separately for cleaner audio, then sync |
+| **Pacing** | Don't rush — let each page load and breathe for 1-2 seconds before narrating |
+| **Highlight clicks** | Use a cursor highlighter tool so viewers can follow your navigation |
